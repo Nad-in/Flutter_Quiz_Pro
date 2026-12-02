@@ -73,21 +73,6 @@ Widget buildCategorieCard(Categorie c, {VoidCallback? onTap}) {
                       overflow: TextOverflow.ellipsis,
                     ),
                   ),
-
-                  const SizedBox(height: 6),
-                  SizedBox(
-                    width: double.infinity,
-                    height: 36,
-                    child: ElevatedButton.icon(
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: Colors.indigo,
-                        foregroundColor: Colors.white,
-                      ),
-                      onPressed: onTap,
-                      icon: const Icon(Icons.play_arrow, size: 18),
-                      label: const Text('Commencer'),
-                    ),
-                  ),
                 ],
               ),
             ),
