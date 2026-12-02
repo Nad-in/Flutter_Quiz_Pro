@@ -24,6 +24,8 @@ Widget buildCategorieCard(Categorie c, {VoidCallback? onTap}) {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+
+
           Container(
             height: 110,
             width: double.infinity,
@@ -40,12 +42,15 @@ Widget buildCategorieCard(Categorie c, {VoidCallback? onTap}) {
                     ),
                   ),
           ),
+
+
           Expanded(
             child: Padding(
               padding: const EdgeInsets.all(10),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+
                   Text(
                     c.nom,
                     style: const TextStyle(
@@ -55,6 +60,7 @@ Widget buildCategorieCard(Categorie c, {VoidCallback? onTap}) {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                   ),
+
                   const SizedBox(height: 4),
                   Expanded(
                     child: Text(
@@ -67,29 +73,19 @@ Widget buildCategorieCard(Categorie c, {VoidCallback? onTap}) {
                       overflow: TextOverflow.ellipsis,
                     ),
                   ),
+
                   const SizedBox(height: 6),
                   SizedBox(
                     width: double.infinity,
+                    height: 36,
                     child: ElevatedButton.icon(
                       style: ElevatedButton.styleFrom(
                         backgroundColor: Colors.indigo,
-                        padding: const EdgeInsets.symmetric(
-                          vertical: 6,
-                          horizontal: 12,
-                        ),
-                        minimumSize: const Size(0, 32),
-                        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                        foregroundColor: Colors.white,
                       ),
                       onPressed: onTap,
-                      icon: const Icon(
-                        Icons.play_arrow,
-                        color: Colors.white,
-                        size: 18,
-                      ),
-                      label: const Text(
-                        'Commencer',
-                        style: TextStyle(color: Colors.white),
-                      ),
+                      icon: const Icon(Icons.play_arrow, size: 18),
+                      label: const Text('Commencer'),
                     ),
                   ),
                 ],
